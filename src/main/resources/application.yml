@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+
+spring:
+  application:
+    name: spring-boot-elk-demo
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.poc: DEBUG
+    org.springframework.web: INFO
+    org.apache.http: WARN
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
