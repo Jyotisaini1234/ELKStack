@@ -4,7 +4,11 @@ build/
 !gradle/wrapper/gradle-wrapper.jar
 !**/src/main/**/build/
 !**/src/test/**/build/
-
+gradle
+gradlew
+gradlew.bat
+HELP.md
+settings.gradle.kts
 ### STS ###
 .apt_generated
 .classpath
